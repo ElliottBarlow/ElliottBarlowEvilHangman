@@ -1,0 +1,39 @@
+import java.util.*;
+
+public class HangmanManager {
+	
+	private Set<String> dictionary;
+	private int length;
+	private int max;
+	
+	public HangmanManager(Collection<String> dictionary, int length, int max) {
+		if (length < 1 || max < 0) {
+			throw new IllegalArgumentException();
+		}
+		dictionary = new TreeSet<>();
+		for (String word: dictionary) {
+			if (word.length() == length) {
+				dictionary.add(word);
+			}
+		}
+		this.length = length;
+		this.max = max;
+	}
+	
+	public Set<String> words() {
+		return new TreeSet<String>();
+	}
+	
+	public int guessesLeft() {
+		return 0;
+	}
+	
+	public Set<Character> guesses() {
+		return new TreeSet<Character>();
+	}
+	
+	public String pattern() {
+		return "";
+	}
+	
+}

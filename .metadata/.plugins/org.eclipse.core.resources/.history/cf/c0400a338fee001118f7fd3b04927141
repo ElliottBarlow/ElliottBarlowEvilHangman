@@ -1,0 +1,13 @@
+import java.util.*;
+
+public class HangmanManager {
+	
+	private Collection<String> dictionary;
+	private int length;
+	private int max;
+	
+	public HangmanManager(Collection<String> dictionary, int length, int max) {
+		
+	}
+	
+}
