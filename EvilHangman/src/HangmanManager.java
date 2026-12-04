@@ -39,20 +39,43 @@ public class HangmanManager {
 	}
 	
 	public int record(char guess) {
-		return 0;
+		
 		// Throw exceptions
+		if (!(guessesLeft > 0) || words.size() == 0) {
+			throw new IllegalStateException();
+		}
+		
+		if (!guesses.add(guess)) {
+			throw new IllegalArgumentException();
+		}
 		
 		// Initialize a map<String, ArrayList<String>> fpr patterns
+		Map<String, ArrayList<String>> patterns = new TreeMap<>();
 		
 		// For each word:
+		for (String word: words) {
+			
 			// Create a pattern string for the word
+			String pattern = "";
+			for (int i = 0; i < word.length(); i += 1) {
+				if (word.charAt(i) == guess) {
+					pattern = pattern + guess;
+				} else {
+					pattern = pattern + "-";
+				}
+			}
+			
 			// Add it to the map or add to an existing one if there is one it already fits
+		}
+			
 		
 		// Find out which pattern leaves the most words by iterating
 		
 		// 
 		// Take one guess away if no char in word
 		// Return amount of chars in that pattern
+		
+		return 0;
 		
 	}
 	

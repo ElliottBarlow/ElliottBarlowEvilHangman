@@ -67,3 +67,22 @@
 2026-12-02 21:06:40.703: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-02 21:06:40.703: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-02 21:06:45.217: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 21:40:12.967: [INFO] CurrentProfilePath: C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 21:40:12.967: [INFO] Profiles total count: 1
+2026-12-04 21:40:12.967: [INFO] Profile: name=Profile 1 path=C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T22:15:06.207Z
+2026-12-04 21:40:12.967: [INFO] LastUsedProfileDir: C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 21:40:12.967: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T22:15:06.207Z
+2026-12-04 21:40:12.967: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 21:40:12.967: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 21:40:12.967: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 21:40:12.967: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 21:40:13.355: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 21:51:36.475: [INFO] CurrentProfilePath: C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 21:51:36.475: [INFO] Profiles total count: 1
+2026-12-04 21:51:36.475: [INFO] Profile: name=Profile 1 path=C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T22:15:06.207Z
+2026-12-04 21:51:36.475: [INFO] LastUsedProfileDir: C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 21:51:36.475: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T22:15:06.207Z
+2026-12-04 21:51:36.475: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 21:51:36.475: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 21:51:36.475: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 21:51:36.475: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
