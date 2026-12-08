@@ -56,16 +56,10 @@ public class HangmanManager {
 		for (String word: words) {
 			
 			// Create a pattern string for the word
-			String pattern = "";
-			for (int i = 0; i < word.length(); i += 1) {
-				if (word.charAt(i) == guess) {
-					pattern = pattern + guess;
-				} else {
-					pattern = pattern + "-";
-				}
-			}
+			String pattern = makePattern(word);
 			
 			// Add it to the map or add to an existing one if there is one it already fits
+			
 		}
 			
 		
@@ -77,6 +71,18 @@ public class HangmanManager {
 		
 		return 0;
 		
+	}
+	
+	public static String makePattern(String word) {
+		String pattern = "";
+		for (int i = 0; i < word.length(); i += 1) {
+			if (word.charAt(i) == guess) {
+				pattern = pattern + guess;
+			} else {
+				pattern = pattern + "-";
+			}
+		}
+		return pattern;
 	}
 	
 }
