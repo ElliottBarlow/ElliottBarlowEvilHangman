@@ -1,3 +1,5 @@
-2026/12/05-03:21:36.477 503c Reusing MANIFEST C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/MANIFEST-000001
-2026/12/05-03:21:36.478 503c Recovering log #3
-2026/12/05-03:21:36.479 503c Reusing old log C:\Users\2006753\OneDrive - Northshore School District\Desktop\Evil Hangman\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/000003.log 
+2026/12/08-18:33:41.648 5484 Log #3: 1 ops saved to Table #4 OK
+2026/12/08-18:33:41.650 5484 Archiving C:\Users\elliott\Desktop\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/000003.log: OK
+2026/12/08-18:33:41.650 5484 Table #4: 1 entries OK
+2026/12/08-18:33:41.652 5484 Archiving C:\Users\elliott\Desktop\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/MANIFEST-000001: OK
+2026/12/08-18:33:41.662 5484 **** Repaired leveldb C:\Users\elliott\Desktop\ElliottBarlowEvilHangman\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database; recovered 1 files; 130 bytes. Some data may have been lost. ****
